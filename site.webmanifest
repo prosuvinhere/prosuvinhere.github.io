@@ -1,0 +1,16 @@
+{
+  "name": "Suvin Singh — Data Engineer & AWS Solutions Architect",
+  "short_name": "Suvin Singh",
+  "description": "Portfolio of Suvin Singh — Data Engineer at Deloitte and AWS Certified Solutions Architect building terabyte-scale ELT pipelines and distributed lakehouses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050608",
+  "theme_color": "#050608",
+  "icons": [
+    {
+      "src": "images/favicon1.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
